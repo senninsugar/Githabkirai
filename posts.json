@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "HTMLとJavaScriptでつくるブログ",
+    "date": "2026-05-19",
+    "category": "フロントエンド",
+    "content": "今回はライブラリを一切使わず、生のJavaScriptのfetch関数を使ってJSONデータを読み込む方法を解説します。"
+  },
+  {
+    "id": 2,
+    "title": "Fetch APIの基本",
+    "date": "2026-05-18",
+    "category": "JavaScript",
+    "content": "fetch()を使うと、ページをリロードすることなく外部のファイルやAPIからデータを取得することができます。"
+  },
+  {
+    "id": 3,
+    "title": "CSS Gridで並べるカード型レイアウト",
+    "date": "2026-05-15",
+    "category": "デザイン",
+    "content": "CSSのGridレイアウトを使うと、画面サイズに応じた綺麗なレスポンシブ対応のブログカードが簡単に作れます。"
+  }
+]
